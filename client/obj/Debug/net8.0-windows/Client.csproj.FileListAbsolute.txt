@@ -1,0 +1,14 @@
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.AssemblyInfoInputs.cache
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.AssemblyInfo.cs
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.csproj.CoreCompileInputs.cache
+C:\Users\HP SLAM\jeu2048\client\bin\Debug\net8.0-windows\Client.exe
+C:\Users\HP SLAM\jeu2048\client\bin\Debug\net8.0-windows\Client.deps.json
+C:\Users\HP SLAM\jeu2048\client\bin\Debug\net8.0-windows\Client.runtimeconfig.json
+C:\Users\HP SLAM\jeu2048\client\bin\Debug\net8.0-windows\Client.dll
+C:\Users\HP SLAM\jeu2048\client\bin\Debug\net8.0-windows\Client.pdb
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.dll
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\refint\Client.dll
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.pdb
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\Client.genruntimeconfig.cache
+C:\Users\HP SLAM\jeu2048\client\obj\Debug\net8.0-windows\ref\Client.dll

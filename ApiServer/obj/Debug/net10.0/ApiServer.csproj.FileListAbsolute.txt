@@ -1,0 +1,14 @@
+C:\Users\HP SLAM\jeu2048\ApiServer\bin\Debug\net10.0\ApiServer.exe
+C:\Users\HP SLAM\jeu2048\ApiServer\bin\Debug\net10.0\ApiServer.deps.json
+C:\Users\HP SLAM\jeu2048\ApiServer\bin\Debug\net10.0\ApiServer.runtimeconfig.json
+C:\Users\HP SLAM\jeu2048\ApiServer\bin\Debug\net10.0\ApiServer.dll
+C:\Users\HP SLAM\jeu2048\ApiServer\bin\Debug\net10.0\ApiServer.pdb
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.AssemblyInfoInputs.cache
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.AssemblyInfo.cs
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.csproj.CoreCompileInputs.cache
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.dll
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\refint\ApiServer.dll
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.pdb
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ApiServer.genruntimeconfig.cache
+C:\Users\HP SLAM\jeu2048\ApiServer\obj\Debug\net10.0\ref\ApiServer.dll
